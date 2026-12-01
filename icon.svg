@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="재우 AI 오피스">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C08050"/>
+      <stop offset="0.7" stop-color="#8B4513"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#FAF6F0"/>
+  <rect x="40" y="40" width="432" height="432" rx="96" fill="url(#g)"/>
+  <circle cx="256" cy="196" r="34" fill="#FFF6E8"/>
+  <rect x="212" y="248" width="28" height="152" rx="14" fill="#FFF6E8"/>
+  <rect x="272" y="248" width="30" height="96" rx="15" fill="#FFF6E8" opacity="0.85"/>
+  <circle cx="286" cy="330" r="9" fill="#8B4513" opacity="0.35"/>
+</svg>

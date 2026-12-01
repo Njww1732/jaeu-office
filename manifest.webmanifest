@@ -1,0 +1,21 @@
+{
+  "name": "재우 AI 오피스",
+  "short_name": "AI 오피스",
+  "description": "재우 AI 오피스 — 오늘 브리핑, 수익화·적립, 체험단·이벤트, 자동화 스케줄 대시보드",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF6F0",
+  "theme_color": "#FAF6F0",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
