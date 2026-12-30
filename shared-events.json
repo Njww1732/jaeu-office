@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "title": "피클 ↔ 뮤즈 공용 이벤트 체크판",
-  "updated_at": "2026-12-30T19:12:00+09:00",
+  "updated_at": "2026-12-30T19:20:00+09:00",
   "privacy_policy": "개인정보 없음 (이름·연락처·이메일·주소·생년월일·개인 계정 ID·친구 태그 미포함)",
   "owners": {
     "pickle": "피클 — 공홈·구글폼·유튜브·네이버폼·체험단·대시보드·당첨 DM 확인 담당",
@@ -20,6 +20,19 @@
     "muse_tracked_organizers": 95
   },
   "entries": [
+    {
+      "id": "skybuddy-aiglass-existing",
+      "owner": "pickle",
+      "platform": "threads",
+      "organizer": "SKY 스카이 (@sky_buddy)",
+      "title": "스카이 AI글라스 출시 기념 스레드 이벤트",
+      "url": "https://www.threads.com/@sky_buddy/post/DhjGbnjANjP",
+      "status": "already_participated",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-01-03",
+      "announce_at": "2027-01-04",
+      "note": "팔로우·좋아요·리포스트·댓글(9시간 전)이 이미 되어 있어 추가 조치 없음 · 자동화 기록 없는 기존 참여 · 누적 응모 수치에는 미포함"
+    },
     {
       "id": "ohella-choseong-1230",
       "owner": "pickle",
