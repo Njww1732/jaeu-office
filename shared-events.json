@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "title": "피클 ↔ 뮤즈 공용 이벤트 체크판",
-  "updated_at": "2026-12-30T10:32:00+09:00",
+  "updated_at": "2026-12-30T19:12:00+09:00",
   "privacy_policy": "개인정보 없음 (이름·연락처·이메일·주소·생년월일·개인 계정 ID·친구 태그 미포함)",
   "owners": {
     "pickle": "피클 — 공홈·구글폼·유튜브·네이버폼·체험단·대시보드·당첨 DM 확인 담당",
@@ -14,12 +14,96 @@
     "AI·자동화 참여 금지 문구가 명시된 이벤트는 excluded로 두고 참여하지 않습니다."
   ],
   "summary": {
-    "pickle_total_applied": 275,
+    "pickle_total_applied": 282,
     "experience_pending": 17,
     "winner_dm_pending": 1,
     "muse_tracked_organizers": 95
   },
   "entries": [
+    {
+      "id": "ohella-choseong-1230",
+      "owner": "pickle",
+      "platform": "instagram",
+      "organizer": "오엘라 (@ohella_home)",
+      "title": "초성 정답 맞히고 스벅 1만원",
+      "url": "https://www.instagram.com/p/DhExXi2m5vd/",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announce_at": "2027-01-08"
+    },
+    {
+      "id": "erc-samhaengsi-1230",
+      "owner": "pickle",
+      "platform": "instagram",
+      "organizer": "지방공기업평가원 (@erc.re.kr)",
+      "title": "2027 새해맞이 '새해복' 삼행시 이벤트",
+      "url": "https://www.instagram.com/p/DhjlRJYk4Li/",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-01-06",
+      "announce_at": "2027-01-07"
+    },
+    {
+      "id": "bomb3r-tree-logo-1230",
+      "owner": "pickle",
+      "platform": "instagram",
+      "organizer": "BOMB3R KOREA (@bomb3r_kr)",
+      "title": "트리 속 숨겨진 비행기 로고 개수 맞히기",
+      "url": "https://www.instagram.com/p/DhjbBvMkwdL/",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-01-06",
+      "announce_at": "2027-01-07"
+    },
+    {
+      "id": "hyundaioutlets-hihi-1230",
+      "owner": "pickle",
+      "platform": "instagram",
+      "organizer": "현대프리미엄아울렛 (@hyundaioutlets)",
+      "title": "대왕 치즈냥이 이름 맞히기",
+      "url": "https://www.instagram.com/p/DhSJiLgD7Yw/",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2026-12-30",
+      "announce_at": "2026-12-30"
+    },
+    {
+      "id": "reumene-strawberry-1230",
+      "owner": "pickle",
+      "platform": "instagram",
+      "organizer": "름이네 (@reumene_garlic)",
+      "title": "연말 감사 퀴즈 (딸기 품종)",
+      "url": "https://www.instagram.com/p/DhhAjxBFnbW/",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announce_at": "2027-01-01"
+    },
+    {
+      "id": "yeoncheon-expo-quiz-1230",
+      "owner": "pickle",
+      "platform": "instagram",
+      "organizer": "연천군청 (@yeoncheongun)",
+      "title": "2029 연천 세계 구석기 엑스포 퀴즈",
+      "url": "https://www.instagram.com/p/DhjmEhKh9kg/",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-01-03",
+      "announce_at": "2027-01-06"
+    },
+    {
+      "id": "518history-institution-quiz-1230",
+      "owner": "pickle",
+      "platform": "instagram",
+      "organizer": "옛 전남도청 (@518history)",
+      "title": "신규 기관명 맞히고 선물 받자",
+      "url": "https://www.instagram.com/p/DhjbCetnyM2/",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-01-10",
+      "announce_at": "2027-01-13"
+    },
     {
       "id": "bankit-2026-yearend",
       "owner": "pickle",
@@ -221,6 +305,42 @@
       "url": "https://www.youtube.com/watch?v=FM_q_k9e3-E",
       "status": "hold",
       "reason": "네이버폼 로그인 필요 (2026-12-30 23:30 마감)"
+    },
+    {
+      "organizer": "학끼오TV · 강원특별자치도교육청 (@haggiogram)",
+      "url": "https://www.instagram.com/p/Dhhfri2CZcC/",
+      "status": "hold",
+      "reason": "퀴즈 5문항을 구글폼으로 제출해야 함 (개인정보 입력 외부 폼 · 2027-01-03 23:59 마감)"
+    },
+    {
+      "organizer": "대구전통시장진흥재단 (@dmarket100)",
+      "url": "https://www.instagram.com/p/Dhj5gQqJx3s/",
+      "status": "hold",
+      "reason": "네이버폼 인증사진·정답 제출 필수 (네이버 로그인 필요 · 2027-01-10 마감)"
+    },
+    {
+      "organizer": "LG유플러스 U+ONE (체리포인트 안내 @cherrypoint_official)",
+      "url": "https://www.instagram.com/p/DhfCOedDpE8/",
+      "status": "hold",
+      "reason": "U+ONE 이벤트 페이지에서 댓글·응모 완료 필요 + 주최 계정 muse_known_organizers"
+    },
+    {
+      "organizer": "신송식품 (@singsong.official)",
+      "url": "https://www.instagram.com/p/DhVCEFzn_PO/",
+      "status": "excluded",
+      "reason": "댓글에 친구·가족 태그 필수"
+    },
+    {
+      "organizer": "정원e샵 (@jungoneshop.official)",
+      "url": "https://www.instagram.com/p/Dhe_eLrB-VN/",
+      "status": "excluded",
+      "reason": "댓글에 친구 1명 태그 필수"
+    },
+    {
+      "organizer": "취뽀 경험 공모전 (안내 @rhdahwjs_123)",
+      "url": "https://www.instagram.com/p/DhgqGhbsTvS/",
+      "status": "excluded",
+      "reason": "개인 경험 글(50~500자) 작성·심사 공모전 — 사용자 본인 경험 필요"
     }
   ],
   "muse_known_organizers": [
