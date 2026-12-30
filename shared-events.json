@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "title": "피클 ↔ 뮤즈 공용 이벤트 체크판",
-  "updated_at": "2026-12-30T19:20:00+09:00",
+  "updated_at": "2026-12-31T06:15:00+09:00",
   "privacy_policy": "개인정보 없음 (이름·연락처·이메일·주소·생년월일·개인 계정 ID·친구 태그 미포함)",
   "owners": {
     "pickle": "피클 — 공홈·구글폼·유튜브·네이버폼·체험단·대시보드·당첨 DM 확인 담당",
@@ -14,9 +14,9 @@
     "AI·자동화 참여 금지 문구가 명시된 이벤트는 excluded로 두고 참여하지 않습니다."
   ],
   "summary": {
-    "pickle_total_applied": 282,
+    "pickle_total_applied": 293,
     "experience_pending": 17,
-    "winner_dm_pending": 1,
+    "winner_dm_pending": 2,
     "muse_tracked_organizers": 95
   },
   "entries": [
@@ -32,6 +32,154 @@
       "deadline": "2027-01-03",
       "announce_at": "2027-01-04",
       "note": "팔로우·좋아요·리포스트·댓글(9시간 전)이 이미 되어 있어 추가 조치 없음 · 자동화 기록 없는 기존 참여 · 누적 응모 수치에는 미포함"
+    },
+    {
+      "id": "gifticon-nanum-emoji-1230",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "사회복지공동모금회(사랑의열매)",
+      "title": "12월 웹진 이모지 퀴즈",
+      "url": "https://nanumnews.or.kr/event/event.html",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announce_at": "2027-01-08"
+    },
+    {
+      "id": "gifticon-tongsang-quiz-1230",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "산업통상부(월간 통상)",
+      "title": "12월 퀴즈 이벤트",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": "gifticon-gukjeong-survey-1230",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "대한민국 정부",
+      "title": "국가정상화 프로젝트 캠페인 만족도 조사",
+      "url": "https://form.naver.com/response/ELzF1DEjgGU",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2026-12-31",
+      "announce_at": "2027-01-08"
+    },
+    {
+      "id": "gifticon-klid-quiz-1230",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "한국지역정보개발원",
+      "title": "《지역정보화》 152호 초성 퀴즈",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSexYEPikhLbbbAys4K_UfFzZ0Aefb_NIMwJ9pQpbVC2iDSvAQ/viewform",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-01-03"
+    },
+    {
+      "id": "gifticon-gwangmyeong-survey-1230",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "광명시",
+      "title": "2027년 시민과의 대화 사전 설문조사",
+      "url": "https://form.naver.com/response/j36IRASjSb",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-01-08"
+    },
+    {
+      "id": "gifticon-koagi-sabo-1230",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "한국수목원정원관리원",
+      "title": "한수정 사보 2026 가을·겨울호 만족도 조사",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-01-08",
+      "announce_at": "2027-01-15"
+    },
+    {
+      "id": "gifticon-kyowon-wintercode-1230",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "교원 빨간펜",
+      "title": "2026 겨울독서 이벤트 — 숨겨진 비밀 암호",
+      "url": "https://kyowonedu.com/KEP/EVT/2026/WINTERCODE.jsp",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-01-10"
+    },
+    {
+      "id": "gifticon-independence-quiz-1230",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "독립기념관",
+      "title": "웹진 Vol.442 독립 타임라인을 맞춰라",
+      "url": "https://www.i815.or.kr/upload/kr/magazine/magazine/97/event.html",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-01-22",
+      "announce_at": "2027-01-25"
+    },
+    {
+      "id": "gifticon-biosafety-quiz-1230",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "한국바이오안전성정보센터",
+      "title": "《바이오세이프티》 바이오 퀴즈",
+      "url": "https://form.naver.com/response/LKLgrxNgNZs",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-01-31"
+    },
+    {
+      "id": "gifticon-biowebzine-emoji-1230",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "국립생물자원관",
+      "title": "2026 생물지기 겨울호 이모지 퀴즈",
+      "url": "https://ehistory.cafe24.com/wp/bio202612/",
+      "status": "applied",
+      "applied_at": "2026-12-30",
+      "deadline": "2027-02-26",
+      "announce_at": "2027-02-26"
+    },
+    {
+      "id": "befm-ep6-quiz-1231",
+      "owner": "pickle",
+      "platform": "youtube",
+      "organizer": "부산영어방송",
+      "title": "김조한의 처음 듣는 이야긴데 EP.6 가덕도신공항 & 신항 댓글 이벤트",
+      "url": "https://www.youtube.com/watch?v=3FNmR6f0lTk",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2026-12-31",
+      "announce_at": "2027-01-05"
+    },
+    {
+      "id": "historymuseum-ep1-cleanup-1231",
+      "owner": "pickle",
+      "platform": "youtube",
+      "organizer": "대한민국역사박물관",
+      "title": "어서와 박물관은 처음이지? EP.1 댓글 이벤트 — 발표 확인 → 미당첨 정리",
+      "status": "not_selected_cleaned",
+      "announced_at": "2026-12-30",
+      "cleaned_at": "2026-12-31"
+    },
+    {
+      "id": "kaist-epilogue-cleanup-1231",
+      "owner": "pickle",
+      "platform": "youtube",
+      "organizer": "KAIST",
+      "title": "Epilogue: 2026 댓글 이벤트 — 발표 확인 → 미당첨 정리",
+      "url": "https://www.youtube.com/watch?v=VAdyjKsjQY8",
+      "status": "not_selected_cleaned",
+      "announced_at": "2026-12-28",
+      "cleaned_at": "2026-12-31"
     },
     {
       "id": "ohella-choseong-1230",
@@ -220,7 +368,8 @@
       "url": "https://www.youtube.com/watch?v=XeODkDEjG8k",
       "status": "applied",
       "applied_at": "2026-12-28",
-      "announce_at": "2026-12-31"
+      "announce_at": "2026-12-31",
+      "note": "12-31 발표 예정 · 커뮤니티 게시물 아직 없음(12-31 06:00 확인)"
     },
     {
       "id": "incheon-g20-1228",
@@ -271,11 +420,16 @@
       "status": "waiting_announce"
     },
     {
-      "id": "jejuandhome-waiting",
+      "id": "jejuandhome-redhyang-1227",
       "owner": "pickle",
       "platform": "threads",
       "organizer": "제주앤홈 (@sunshine_2jun)",
-      "status": "waiting_announce"
+      "title": "레드향 나눔 이벤트 — 당첨자 발표 확인 (1번 당첨)",
+      "url": "https://www.threads.com/@sunshine_2jun/post/Dhg5cQpk3uc",
+      "status": "winner_dm",
+      "applied_at": "2026-12-27",
+      "announced_at": "2026-12-29",
+      "note": "당첨자 발표 게시물에 1번으로 등재 · 당첨자가 먼저 DM 연락(12-29 당일 밤까지 안내) · 사용자 승인 대기 중(미발신)"
     },
     {
       "id": "binggrae-waiting",
@@ -354,6 +508,12 @@
       "url": "https://www.instagram.com/p/DhgqGhbsTvS/",
       "status": "excluded",
       "reason": "개인 경험 글(50~500자) 작성·심사 공모전 — 사용자 본인 경험 필요"
+    },
+    {
+      "organizer": "NH농협상호금융 (YouTube)",
+      "url": "https://www.youtube.com/watch?v=_XHOlzfp_4Y",
+      "status": "excluded",
+      "reason": "「자동 응모 서비스(AI) 활용 의심 계정은 당첨자 선정에서 제외」 문구 명시"
     }
   ],
   "muse_known_organizers": [
