@@ -1048,6 +1048,12 @@
       "url": "https://ko.surveymonkey.com/r/58CMBJT",
       "status": "hold",
       "reason": "지역사회 의견조사(커피 기프티콘) — 설문 문항 미확인·의견형(2027-01-09) → 미검토"
+    },
+    {
+      "organizer": "대외경제정책연구원(KIEP)",
+      "url": "https://ddalkak.work/events/kiep-sns-satisfaction-2612",
+      "status": "excluded",
+      "reason": "SNS 채널 만족도 조사 — 주최자 공지에 자동 응모 금지 명시(2027-01-04) → 미참여·링크만 기록"
     }
   ],
   "muse_known_organizers": [
