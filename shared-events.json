@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "title": "피클 ↔ 뮤즈 공용 이벤트 체크판",
-  "updated_at": "2026-12-31T06:15:00+09:00",
+  "updated_at": "2027-01-01T06:15:00+09:00",
   "privacy_policy": "개인정보 없음 (이름·연락처·이메일·주소·생년월일·개인 계정 ID·친구 태그 미포함)",
   "owners": {
     "pickle": "피클 — 공홈·구글폼·유튜브·네이버폼·체험단·대시보드·당첨 DM 확인 담당",
@@ -14,12 +14,163 @@
     "AI·자동화 참여 금지 문구가 명시된 이벤트는 excluded로 두고 참여하지 않습니다."
   ],
   "summary": {
-    "pickle_total_applied": 293,
+    "pickle_total_applied": 313,
     "experience_pending": 17,
     "winner_dm_pending": 2,
     "muse_tracked_organizers": 95
   },
   "entries": [
+    {
+      "id": "gifticon-incheon-transit-survey-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "인천교통공사",
+      "title": "2026년 인천교통공사 Highlights Report 의견 조사",
+      "url": "https://form.naver.com/response/3MpgPjaaFIb",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-03",
+      "announce_at": "2027-01-06"
+    },
+    {
+      "id": "gifticon-gambling-quiz-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "강원특별자치도교육청·강원경찰청",
+      "title": "청소년 도박 예방 웹드라마 시청자 퀴즈 이벤트",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhf4ROobEDr8sOL6XPoiycMbUzkPrBm5qR-v3DNCbay_g-oQ/viewform",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-03",
+      "announce_at": "2027-01-05"
+    },
+    {
+      "id": "gifticon-daegu-quiz-385",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "대구광역시",
+      "title": "대구광역시 금주의 퀴즈 제385회",
+      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=385",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-03",
+      "announce_at": "2027-01-04"
+    },
+    {
+      "id": "gifticon-ott-survey-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "스페이스애드",
+      "title": "직장인의 OTT·영화관 트렌드 서베이",
+      "url": "https://smore.im/form/t9C1jqycK8",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-05",
+      "announce_at": "2027-01-13"
+    },
+    {
+      "id": "gifticon-hug-vision-survey-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "주택도시보증공사(HUG)",
+      "title": "대국민 비전·전략 인지도 설문조사",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScgSVZiAuQOa5H44zxdcx5tj3K1AKP8kQZYl67k1FlW9zwoCQ/viewform",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-08"
+    },
+    {
+      "id": "gifticon-sudal-spray-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "수달코리아",
+      "title": "신제품 '멀티 스프레이' 출시 기념 퀴즈 이벤트",
+      "url": "https://form.naver.com/response/APdqZKtiNhC",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-08",
+      "announce_at": "2027-01-15"
+    },
+    {
+      "id": "gifticon-funkeys-typing-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "펀키스(브라보텍)",
+      "title": "펀키스 타자왕 챌린지 참여 이벤트",
+      "url": "https://funkeys.co.kr/typing/",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-11",
+      "announce_at": "2027-01-12"
+    },
+    {
+      "id": "gifticon-yozummali-quiz-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "브라보 마이 라이프",
+      "title": "요즘말 능력고사 1탄, 나는 몇 점?",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdiSTxQnnhkIXU3uq_OpbLplxnTb5DFetv1thHoOKIOplbnXQ/viewform",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-15"
+    },
+    {
+      "id": "gifticon-icouncil-hidden-space-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "인천광역시의회",
+      "title": "「인천의정소식」 166호 독자 이벤트 — 의회 속 숨은 공간 찾기",
+      "url": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
+      "status": "applied_duplicate_confirmed",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-30",
+      "note": "기존 신청 등록 확인(중복 알림) — 신규 제출 아님, 정답 '의회방송국·스튜디오(본관 지하 1층)' 기입 확인 · 누적 응모 수치에는 미포함"
+    },
+    {
+      "id": "gifticon-foryou-quiz-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "강동경희대학교병원",
+      "title": "《FOR YOU+》 겨울호(vol.165) 빈칸 퀴즈 이벤트",
+      "url": "https://form.naver.com/response/KhUm4JnbYck",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-31",
+      "announce_at": "2027-02-08"
+    },
+    {
+      "id": "gifticon-kca-quiz-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "한국방송통신전파진흥원(KCA)",
+      "title": "《미디어 이슈&트렌드》 77호 독자 퀴즈 이벤트",
+      "url": "https://www.kca.kr/Media_Issue_Trend/vol77/event.html",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-31"
+    },
+    {
+      "id": "gifticon-kca-survey-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "한국방송통신전파진흥원(KCA)",
+      "title": "2026년 《미디어 이슈&트렌드》 웹진 만족도 조사",
+      "url": "https://form.naver.com/response/4YFsW9kHEbL",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-31"
+    },
+    {
+      "id": "gifticon-propose-quiz-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "경희의료원",
+      "title": "웹진 《프러포즈》 2026 겨울호 퀴즈&독자 후기",
+      "url": "https://ehistory.cafe24.com/wp/propose_vol460/",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-02-26"
+    },
     {
       "id": "skybuddy-aiglass-existing",
       "owner": "pickle",
@@ -366,10 +517,12 @@
       "organizer": "대한씨름협회_씨리즈",
       "title": "유튜브 구독·댓글 이벤트",
       "url": "https://www.youtube.com/watch?v=XeODkDEjG8k",
-      "status": "applied",
+      "status": "not_selected_cleaned",
       "applied_at": "2026-12-28",
       "announce_at": "2026-12-31",
-      "note": "12-31 발표 예정 · 커뮤니티 게시물 아직 없음(12-31 06:00 확인)"
+      "note": "12-31 커뮤니티 당첨자 발표(11명 — 1등 @sukwonl9818·스타벅스 10명)에 @NJWW-051 없음 → 미당첨 확정 · 영상 XeODkDEjG8k 댓글 삭제·좋아요 취소 상태 확인·채널 구독 취소(2027-01-01) · 「내 구독정보 모두 비공개」는 재우님 요청 시 복구",
+      "announced_at": "2026-12-31",
+      "cleaned_at": "2027-01-01"
     },
     {
       "id": "incheon-g20-1228",
@@ -452,6 +605,111 @@
       "organizer": "바다로 (@badaro_order_the_sea)",
       "status": "event_ended_no_submit",
       "note": "폼 마감으로 개인정보 미제출 · 다음 무료 이벤트 대기"
+    },
+    {
+      "id": "gifticon-kvic-survey-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "한국벤처투자(KVIC)",
+      "title": "2027년 1월 기관 만족도 조사",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfSFEMSjEMBnuR_Hh13ei9LgDtAY_aKMQ7zGBBTf1_DmdwSpw/viewform",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-10",
+      "announce_at": "2027-01-12"
+    },
+    {
+      "id": "gifticon-programmers-ai-campus-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "프로그래머스(그렙)",
+      "title": "[AI 캠퍼스 이벤트] 프로그래머스와 역량(羊) 키우기",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA/viewform",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-10"
+    },
+    {
+      "id": "gifticon-moe-happyedu-quiz-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "교육부(행복한교육)",
+      "title": "《행복한교육》 2026 겨울호 빈칸 퀴즈",
+      "url": "https://happyedu.moe.go.kr/happy/happyEventPopup.do?nttId=44319",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": "gifticon-peanutpm-quiz-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "피넛Pick(Peanut Studio)",
+      "title": "피넛PM 출시 기념 퀴즈 이벤트",
+      "url": "https://peanutpick.com/pm-event/",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-14",
+      "announce_at": "2027-01-15"
+    },
+    {
+      "id": "gifticon-peanutpick-survey-2027-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "피넛Pick(Peanut Studio)",
+      "title": "피넛Pick 2027 새해 이용 만족도 조사",
+      "url": "https://peanutpick.com/survey-2027/",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-03",
+      "announce_at": "2027-01-04"
+    },
+    {
+      "id": "gifticon-cufs-book-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "사이버한국외국어대학교",
+      "title": "사이버한국외대 X 중앙일보 '책 읽는 우리' 캠페인 - 12월 추천 도서 증정 이벤트",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdRShuYeGVkUa1QWH2MRagG5c1s_YVa4fkQR7cx2YQeHakkhA/viewform",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2027-01-10",
+      "announce_at": "2027-01-13"
+    },
+    {
+      "id": "gifticon-ekr-webzine-quiz-1231",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "한국농어촌공사",
+      "title": "한국농어촌공사 웹진 《흙사랑 물사랑》 11+12월호 독자 퀴즈",
+      "url": "https://www.ekr.or.kr/Kkrpub/webzine/2026/11+12/event2.html",
+      "status": "applied",
+      "applied_at": "2026-12-31",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": "gifticon-saf-quiz-0101",
+      "owner": "pickle",
+      "platform": "web",
+      "organizer": "한국항공협회(항공일자리센터)",
+      "title": "하늘을 위한 초록빛 선택, SAF 퀴즈",
+      "url": "https://www.airtransport.or.kr/SAF_quiz_event.html",
+      "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSc62OGvC-7vGvK540F4ITuiWipXQTQXmqUhyZB22_aXVV0sNg/viewform",
+      "status": "applied",
+      "applied_at": "2027-01-01",
+      "deadline": "2027-01-14"
+    },
+    {
+      "id": "fila-christmas-comment-cleanup-0101",
+      "owner": "pickle",
+      "platform": "instagram",
+      "organizer": "휠라 언더웨어 (@fila_underwear)",
+      "title": "크리스마스 소원 공유 댓글 이벤트 — 내 댓글 1건 삭제",
+      "url": "https://www.instagram.com/p/DhUdCsLP2R-/",
+      "status": "not_selected_cleaned",
+      "announced_at": "2026-12-28",
+      "cleaned_at": "2027-01-01",
+      "note": "미당첨 정리 이월분(댓글 1건) 삭제 완료"
     }
   ],
   "excluded_or_hold": [
@@ -514,6 +772,282 @@
       "url": "https://www.youtube.com/watch?v=_XHOlzfp_4Y",
       "status": "excluded",
       "reason": "「자동 응모 서비스(AI) 활용 의심 계정은 당첨자 선정에서 제외」 문구 명시"
+    },
+    {
+      "organizer": "한국지질자원연구원(KIGAM)",
+      "url": "https://form.naver.com/response/FJ79E5yC8NY",
+      "status": "hold",
+      "reason": "e-소식지·SNS 미구독자에게도 만족 이유·유익했던 콘텐츠(13번) 필수 응답 요구 — 허위 응답 없이 제출 불가 (2027-01-07 마감)"
+    },
+    {
+      "organizer": "보건복지부·한국건강증진개발원 (나만의 금연구독 PLUS)",
+      "url": "https://nodam.kr/plus/",
+      "status": "hold",
+      "reason": "금연 경험 전제 문항만 존재(흡연 안 함/해당 없음 선택지 없음) — 허위 응답 없이 진행 불가 (2027-01-08 마감)"
+    },
+    {
+      "organizer": "서울특별시 용산구 (용산구소식 다른 그림 찾기)",
+      "url": "https://www.yongsannews.com/vol603/sub16.html",
+      "status": "hold",
+      "reason": "3곳 정답 찾음·입력란 열림, 그러나 제출에 보안문자(CAPTCHA) 필요 — 우회 금지 (2027-01-12 마감 · 이메일 제출은 외부 발신 승인 필요)"
+    },
+    {
+      "organizer": "행정공제회 (행공이의 빈칸 퀴즈)",
+      "url": "https://form.naver.com/response/JdlQjG2o2YQ",
+      "status": "hold",
+      "reason": "네이버 로그인(nid.naver.com) 필요 — 로그인 금지 상태 (2027-01-17 마감)"
+    },
+    {
+      "organizer": "WE호텔제주 (고객 설문 이벤트)",
+      "url": "https://forms.gle/C3s2fqaTEuFFUiwk9",
+      "status": "excluded",
+      "reason": "구글폼 응답 조기 종료(closedform) — 마감(2027-01-17) 전 종료 확인"
+    },
+    {
+      "organizer": "더벤티 (@theventi_official)",
+      "url": "https://www.instagram.com/p/DhmGrJaHsCy/",
+      "status": "excluded",
+      "reason": "Npay(포인트·머니) 누적 결제 금액 TOP 50 경품 이벤트 — 더벤티 매장 Npay QR 결제(구매) 필수 + 네이버페이 이벤트에서 마케팅·개인정보 제공 동의 후 참여 신청(2027-01-04~01-31 · 네이버 로그인 필요) → 구매 필수 제외"
+    },
+    {
+      "organizer": "엘르보이스 × 한샘",
+      "url": "https://smore.im/form/Kcui5moPLN",
+      "status": "hold",
+      "reason": "THE SAFE GROUND 캠페인 설문조사 — 마지막 캠페인 소감 주관식(필수) 창작 서술 필요(2027-01-10) → 보류"
+    },
+    {
+      "organizer": "생활건강체육진흥회",
+      "url": "https://www.araform.kr/form/service/MQO4X3",
+      "status": "hold",
+      "reason": "2026 생활건강체육진흥회 연말 설문조사 — 아라폼 13단계 정성 서술형 의견 필수(2027-01-05) → 보류"
+    },
+    {
+      "organizer": "프랭클린(FRANKLiiN)",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScegCOjMhpqLVftTn_2V9rj8RYOK_Ap7xNGoVOf4NPw7DsuIg/viewform",
+      "status": "hold",
+      "reason": "2026 프랭클린 고객 만족도 조사 — 브랜드 구매 고객 대상(2027-01-11) → 자격 미달 보류"
+    },
+    {
+      "organizer": "맥스봉 탐구생활(CJ올리브네트웍스)",
+      "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=xfVq7k9oOUWetmR5OvCAJ4TgmR4Tbg1IkriubUI5MFpUNUhSTkZWUVFTS0ZURlJLT1czNVJLTkk0Ty4u",
+      "status": "hold",
+      "reason": "맥스봉 탐구생활 2027 새해 덕담 한마디 — 회사명·회사 이메일 필수(2027-01-08) → 보류"
+    },
+    {
+      "organizer": "우체국물류지원단",
+      "url": "https://form.naver.com/response/JYEFNB3PWv4",
+      "status": "auth",
+      "reason": "국민 눈높이 기준 예산 운용 적정성 설문조사 — 네이버 로그인 필요(2027-01-08) → 미진행"
+    },
+    {
+      "organizer": "전남인재평생교육진흥원",
+      "url": "https://form.naver.com/response/H3avGnYtYfq",
+      "status": "auth",
+      "reason": "2026 웹진 젠틀뉴스 만족도 조사 및 SNS구독 이벤트 — 네이버 로그인 필요(2027-01-08) → 미진행"
+    },
+    {
+      "organizer": "글로컬대학",
+      "url": "https://form.naver.com/response/KaiE6QmP1Pm",
+      "status": "auth",
+      "reason": "글로컬대학 협력의 연결고리를 찾아라! 퀴즈 이벤트 — 네이버 로그인 필요(2027-01-04) → 미진행"
+    },
+    {
+      "organizer": "한국재정정보원",
+      "url": "https://form.naver.com/response/62JXyjQvFrr",
+      "status": "auth",
+      "reason": "모두의 재정 초대 이벤트 — 네이버 로그인 필요(2027-01-20) → 미진행"
+    },
+    {
+      "organizer": "경기도",
+      "url": "https://form.naver.com/response/DXtX9R1h4St",
+      "status": "auth",
+      "reason": "경기도 캐릭터 봉공이 하반기 만족도 설문조사 — 네이버 로그인 필요(2027-01-06) → 미진행"
+    },
+    {
+      "organizer": "서울주택도시개발공사(SH)",
+      "url": "https://form.naver.com/response/IMG7wP92VsG",
+      "status": "auth",
+      "reason": "SH 청렴일보 - 도전! 시민 팩트체커 — 네이버 로그인 필요(2027-02-01) → 미진행"
+    },
+    {
+      "organizer": "한국공항보안",
+      "url": "https://form.naver.com/response/DBV2QqTCAOi",
+      "status": "auth",
+      "reason": "위탁 수하물 반입 금지 물품 퀴즈 — 네이버 로그인 필요(2027-01-03) → 미진행"
+    },
+    {
+      "organizer": "KCA",
+      "url": "https://form.naver.com/response/GNkoOCHdh70",
+      "status": "auth",
+      "reason": "2027 갓생 착즙 테스트 — 네이버 로그인+네이버 검색 캡처 필요(2027-01-17) → 미진행"
+    },
+    {
+      "organizer": "중고나라",
+      "url": "https://web.joongna.com/event/1528",
+      "status": "auth",
+      "reason": "문앞택배 빈칸 이벤트 — 중고나라 로그인 회원 댓글 필요(2027-01-10) → 미진행"
+    },
+    {
+      "organizer": "해태제과(고향만두)",
+      "url": "https://promotion.ht.co.kr/?eventPk=30",
+      "status": "hold",
+      "reason": "돌아온 추억의 고향만두 게임 1차 — 닉네임·연락처 등록까지 했으나 원격 브라우저에서 게임 캔버스 미렌더링으로 자동응모 미완료(2027-01-31) → 보류"
+    },
+    {
+      "organizer": "충주시",
+      "url": "https://form.naver.com/response/1TTeccTgivR",
+      "status": "hold",
+      "reason": "상품 실은 퍼즐퀴즈 2027년 1월호 — 참여 대상 충주시민(2027-01-10) → 자격 미달"
+    },
+    {
+      "organizer": "시흥시",
+      "url": "https://form.naver.com/response/8AvK2gRNnfR",
+      "status": "hold",
+      "reason": "시흥시 기본사회 설문조사 — 참여 대상 시흥시민·약 15분(2027-01-15) → 자격 미달"
+    },
+    {
+      "organizer": "대전 대덕구 평생학습관",
+      "url": "https://form.naver.com/response/2WpiSan7Ndj",
+      "status": "hold",
+      "reason": "2027년 대덕구 평생학습관 강좌 수요조사 — 대덕구민·생활권자 대상(2027-01-29) → 자격 미달"
+    },
+    {
+      "organizer": "용인시 관광진흥과",
+      "url": "https://itour.yongin.go.kr/community/4765",
+      "status": "auth",
+      "reason": "용인관광 열린관광 코스 투표 — 커뮤니티 로그인 후 글 작성 필요(2027-01-06) → 미진행"
+    },
+    {
+      "organizer": "메디잡(케어랩스)",
+      "url": "https://blog.naver.com/carelabs_medijob/224529281113",
+      "status": "auth",
+      "reason": "2026 메디잡 고객만족도 조사 — 메디잡 회원 로그인 필요(2027-01-15) → 미진행"
+    },
+    {
+      "organizer": "LG전자",
+      "url": "https://www.lge.co.kr/benefits/exhibitions/detail-PE01070001",
+      "status": "auth",
+      "reason": "LG gram Pro AI 2027 사전 퀴즈 — LG전자 회원 로그인 필요(2027-01-04) → 미진행"
+    },
+    {
+      "organizer": "서울특별시",
+      "url": "https://mvoting.seoul.go.kr/mvoting/voting/policyvote/selectPolicyvote.do?vote_no=100157",
+      "status": "auth",
+      "reason": "엠보팅 퀴즈·의견조사 — 로그인·본인인증 필요(2027-01-05) → 미진행"
+    },
+    {
+      "organizer": "인천광역시 부평구청",
+      "url": "https://form.naver.com/response/IAyyoN86cMC",
+      "status": "auth",
+      "reason": "부평구청 카카오톡 채널 퀴즈 — 카카오톡 채널 친구 추가 필요(2027-01-15) → 미진행"
+    },
+    {
+      "organizer": "인천광역시 도시계획과",
+      "url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1298",
+      "status": "hold",
+      "reason": "2045년 인천도시기본계획 시민의견 설문 — 인천광역시민 대상(2027-07-31) → 자격 미달"
+    },
+    {
+      "organizer": "한국농촌경제연구원 농업관측센터",
+      "url": "https://aglook.krei.re.kr/event/board/6",
+      "status": "hold",
+      "reason": "농업전망 2027 사전등록 이벤트 — 행사 당일(2027-01-21) 현장 참석 확인자만 추첨(2027-01-20) → 미제출"
+    },
+    {
+      "organizer": "인사혁신처 인재정보담당관실",
+      "url": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/index.jsp?boardId=bbs_0000000000000020&category=&cntId=1932&mode=view",
+      "status": "hold",
+      "reason": "국민추천제 누리집 오류 제보 — 참여 서식(hwpx) 작성 후 담당자 이메일 제출 필요(2027-01-31) → 미제출"
+    },
+    {
+      "organizer": "슈마커",
+      "url": "https://shoemarker.co.kr/ASP/Event/AddPage/EventView_WishShoe.asp?EventIDX=4036",
+      "status": "auth",
+      "reason": "소원을 말하슈 — 회원가입·로그인 후 댓글 입력 필요(2027-01-06) → 미진행"
+    },
+    {
+      "organizer": "인천광역시의회",
+      "url": "https://www.icouncil.go.kr/main/vote/voteApplyForm.do?pgno=1&vote_seq=100",
+      "status": "hold",
+      "reason": "「인천의정소식」 166호 독자 설문조사 — 소식지 구독·열람 전제 문항(2027-01-30) → 미제출"
+    },
+    {
+      "organizer": "대전광역시가족센터",
+      "url": "https://form.naver.com/response/LILts6UZ5hc",
+      "status": "hold",
+      "reason": "다문화소식지 《어울림》 구독자 만족도 조사 — 구독자 대상(2027-01-15) → 미제출"
+    },
+    {
+      "organizer": "인천광역시교육청",
+      "url": "https://ice-care.co.kr/",
+      "status": "hold",
+      "reason": "나침반 12월호 웹진 퀴즈톡 — 인천 관내 학생 대상(2027-01-06) → 자격 미달"
+    },
+    {
+      "organizer": "순천시",
+      "url": "https://form.naver.com/response/KR6kMKBvSHQ",
+      "status": "hold",
+      "reason": "2026년 순천소식지 만족도 설문조사 — 순천소식 미구독·미열람으로 응답 불가(2026-12-31) → 미제출"
+    },
+    {
+      "organizer": "한국콘텐츠진흥원(KOCCA)",
+      "url": "https://kocca.kr/global/2026_9+10/survey.html",
+      "status": "hold",
+      "reason": "글로벌 게임산업 트렌드 Vol.79 만족도 조사 — 보고서 미열람·약 40문항(2026-12-31) → 미제출"
+    },
+    {
+      "organizer": "천안문화재단(도솔문예)",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSexuBCUnYN9k86AIirGvL9xnhHRAi97ikSKy_GzS3FsxVndbw/viewform",
+      "status": "excluded",
+      "reason": "2026 「도솔문예」 만족도 조사 — 양식에 'AI를 이용한 자동 응모는 불가합니다' 명시(2026-12-31) → 제외"
+    },
+    {
+      "organizer": "한국철도공사(코레일)",
+      "url": "https://form.naver.com/response/1sMoU0ZbSt3",
+      "status": "excluded",
+      "reason": "2026 코레일 베스트 서비스 국민투표 — 접속 시 '설문이 종료되었습니다' 조기 마감(2026-12-31) → 제외"
+    },
+    {
+      "organizer": "한국환경공단(에어코리아)",
+      "url": "https://www.airkorea.or.kr/web/eventPopup",
+      "status": "excluded",
+      "reason": "2026년 에어코리아 고객만족도 조사 — 설문기간 2026-12-23~12-29 종료(12-31 접속 확인) → 제외"
+    },
+    {
+      "organizer": "부산디지털대학교(@bdu_univ)",
+      "url": "https://www.instagram.com/bdu_univ/",
+      "status": "auth",
+      "reason": "2027학년도 신·편입생 새해 퀴즈 이벤트 — 인스타·페이스북·유튜브 팔로우/좋아요 후 네이버폼(네이버 로그인 필수) 제출 + 댓글 필수(2027-01-10) → 미진행"
+    },
+    {
+      "organizer": "한국교육방송공사(EBS)",
+      "url": "https://ddalkak.work/events/ebs-haetong-s2-ep8-quiz-2612",
+      "status": "auth",
+      "reason": "해통소통 탐험대 시즌2 8회 퀴즈 이벤트 — 네이버 폼 로그인·SNS 아이디 필요(2027-01-05) → 미진행"
+    },
+    {
+      "organizer": "식품의약품안전처",
+      "url": "https://ddalkak.work/events/mfds-food-poisoning-video-2612",
+      "status": "auth",
+      "reason": "식중독 예방 영상 시청 이벤트 — 네이버 로그인·SNS 계정 필요(2027-01-06) → 미진행"
+    },
+    {
+      "organizer": "질병관리청",
+      "url": "https://ddalkak.work/events/kdca-health-news-cardio-quiz-2612",
+      "status": "auth",
+      "reason": "이달의 건강소식 퀴즈 이벤트(심뇌혈관질환 예방·관리법) — 로그인·SNS 계정 필요(2027-01-15) → 미진행"
+    },
+    {
+      "organizer": "체리포인트(토스)",
+      "url": "https://www.instagram.com/cherrypoint_official/",
+      "status": "excluded",
+      "reason": "토스 윷놀이 코카콜라 기프티콘 100% 이벤트 — 토스 앱에서만 참여(2027-01-01 한정) → 앱 필요로 제외"
+    },
+    {
+      "organizer": "서울특별시 중구",
+      "url": "https://ko.surveymonkey.com/r/58CMBJT",
+      "status": "hold",
+      "reason": "지역사회 의견조사(커피 기프티콘) — 설문 문항 미확인·의견형(2027-01-09) → 미검토"
     }
   ],
   "muse_known_organizers": [
